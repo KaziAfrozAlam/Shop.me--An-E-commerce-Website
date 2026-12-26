@@ -6,7 +6,7 @@ Welcome to Shop.me, an open-source E-commerce website project! This project aims
 - **Product Categories**: Determined the product range, including clothing, electronics, home goods, or a mix.
 - **User Interface (UI)**: Planned user interaction for browsing, adding to cart, and checkout, visualized through wireframes.
 - **User Experience (UX)**: Ensured ease of navigation with search filters, product descriptions, and clear calls to action.
-
+- **Website Chatbot**: Integrated Chatbot so tit acts as analways-on sales associate and support desk - answering product questions.
 ## Frontend Development
 
 - **HTML**: Structured web pages for content and layout.

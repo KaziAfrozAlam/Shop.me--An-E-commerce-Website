@@ -215,13 +215,13 @@ This was a collaborative academic project completed by a team of four members.
 
 My primary contributions focused on the homepage, website navigation and product browsing experience, along with testing and debugging activities.
 
-Homepage Development: Contributed to developing the homepage and its frontend presentation.
+**Homepage Development**: Contributed to developing the homepage and its frontend presentation.
 
-Navigation: Worked on website navigation to help users access different sections of the e-commerce platform.
+**Navigation**: Worked on website navigation to help users access different sections of the e-commerce platform.
 
-Product Browsing: Contributed to product browsing, including product and category-related interfaces.
+**Product Browsing**: Contributed to product browsing, including product and category-related interfaces.
 
-Testing and Debugging: Tested website functionality, identified issues and assisted in debugging to improve the overall user experience.
+**Testing and Debugging**: Tested website functionality, identified issues and assisted in debugging to improve the overall user experience.
 
 **Team Collaboration**
 

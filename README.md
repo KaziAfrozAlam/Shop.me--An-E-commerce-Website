@@ -213,11 +213,19 @@ This was a collaborative academic project completed by a team of four members.
 
 **My Contribution – Kazi Afroz Alam**
 
-[Add a concise description of the specific pages, frontend components, JavaScript functionality, integrations, testing or documentation that you personally worked on.]
+My primary contributions focused on the homepage, website navigation and product browsing experience, along with testing and debugging activities.
+
+Homepage Development: Contributed to developing the homepage and its frontend presentation.
+
+Navigation: Worked on website navigation to help users access different sections of the e-commerce platform.
+
+Product Browsing: Contributed to product browsing, including product and category-related interfaces.
+
+Testing and Debugging: Tested website functionality, identified issues and assisted in debugging to improve the overall user experience.
 
 **Team Collaboration**
 
-The project involved collaborative planning, development and coordination among team members. Responsibilities were distributed across the project to develop the different website interfaces and functionality.
+The project involved collaborative planning, development and coordination among all three team members. Responsibilities were shared across different website interfaces and functionalities.
 
 ## Team Members
 
@@ -229,7 +237,7 @@ The project was developed collaboratively by:
 
 ## Limitations and Future Improvements
 
-The project demonstrates frontend web development concepts and a shopping workflow. It is not intended to represent a complete production-ready e-commerce system.
+The current project primarily focuses on frontend development and demonstrates the core interfaces of an e-commerce website.
 
 Potential areas for further development include:
 
